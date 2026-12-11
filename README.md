@@ -10,6 +10,7 @@ Mechanical engineering senior (aerospace minor) at NYU Tandon and aerodynamics l
 
 - **Undergraduate Researcher, High-Speed CFD** (NYU Tandon, Prof. Nicholas DiZinno, Sept 2026–present): extending a strongly implicit incompressible-flow method to the supersonic blunt-body problem: bow shock, shock standoff, and the mixed subsonic–supersonic region. Ongoing group work, not yet public.
 - **Aerodynamics Lead, [Flap Jacks](https://github.com/badrelsayedNYU/flap-jacks)** (NYU Tandon senior design, team of five, Aug 2026–present): 3D rotating-frame and dynamic-mesh CFD in ANSYS Fluent, plus in-house blade-element momentum (BEM) modeling on XFOIL polars, for a trailing-edge-flap controller on a scaled NREL 5-MW turbine. [My aerodynamics work →](https://github.com/badrelsayedNYU/flap-jacks/tree/main/aero)
+- **Abstract accepted, ASME OMAE 2027** (The Hague): laminar flow separation on a scaled smart wind-turbine rotor, with N. DiZinno and I. Sahin. Full paper in preparation.
 - **Propulsion Lead, AIAA Design/Build/Fly** (NYU, Nov 2025–present).
 
 ## Projects
